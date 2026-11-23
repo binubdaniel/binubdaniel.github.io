@@ -52,11 +52,9 @@ const ExperienceSection = () => {
             firm&apos;s AI work: three projects across five delivery teams. I fund
             what maps to a quantified financial outcome and cut what does not,
             using Value Causation Trees that tie every proposed intervention to
-            the P&amp;L before it earns headcount. I grew the AI product function
-            from four people to eighteen and was promoted to Lead within eleven
-            months. The hard part is almost never the model. It is deciding what a
-            business can safely hand to agents, and designing the system so it
-            earns that trust.
+            the P&amp;L before it earns headcount. The hard part is almost never
+            the model. It is deciding what a business can safely hand to agents,
+            and designing the system so it earns that trust.
           </p>
           <p>
             Before that I built the AI capability from zero at Bridge Global,
