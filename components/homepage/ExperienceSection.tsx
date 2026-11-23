@@ -67,12 +67,18 @@ const ExperienceSection = () => {
             service of one thing: systems a client would trust in production.
           </p>
           <p>
-            I come at product from the founder side too. I started Socife
-            Technologies and ran it for six years, owning the strategy, the P&amp;L,
-            hiring, fundraising, and the investor relationships, not just the
-            code. I took it from zero to ten thousand users, made the hard call to
-            pivot when the first model stalled, and learned that a sustainable
-            business is its own kind of engineering, with its own failure modes.
+            Socife is where most of my product sense was formed. I founded it and
+            ran it for six years, and as founder the whole thing was mine to work
+            out: what the market actually needed and what users would pay for,
+            what belonged on the roadmap and what to cut, how the product made
+            money, and how it was priced. I lived in the numbers that decide
+            whether a company survives, from CAC and LTV up to EBITDA and PAT, and
+            made the calls on where the budget went and who to hire. I took it
+            from zero to ten thousand users, pivoted when the first idea stalled,
+            and carried the P&amp;L, the fundraising, and the investor
+            relationships the whole way. It taught me the parts of product that no
+            spec covers, and that a sustainable business is its own kind of
+            engineering, with its own failure modes.
           </p>
           <p>
             Before that I co-founded College-Shore, an education platform
