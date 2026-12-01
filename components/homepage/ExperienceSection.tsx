@@ -49,11 +49,11 @@ const ExperienceSection = () => {
             These days I lead AI product at Techjays, where I own two flagship
             platforms, an AI Operations Intelligence Platform and a Context Layer
             for Enterprise, and hold portfolio-level review authority over the
-            firm&apos;s AI work: three projects across five delivery teams. I fund
-            what maps to a quantified financial outcome and cut what does not,
-            using Value Causation Trees that tie every proposed intervention to
-            the P&amp;L before it earns headcount. The hard part is almost never
-            the model. It is deciding what a business can safely hand to agents,
+            firm&apos;s AI work: three projects across five delivery teams. I
+            review and prioritise that work by its financial case, and push back
+            on what doesn&apos;t earn its place, using Value Causation Trees that
+            tie every proposed intervention to the P&amp;L before it moves onto
+            the roadmap. The hard part is almost never the model. It is deciding what a business can safely hand to agents,
             and designing the system so it earns that trust.
           </p>
           <p>

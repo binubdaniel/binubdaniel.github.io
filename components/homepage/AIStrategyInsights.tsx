@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Shield, TrendingUp, Zap, Target, ArrowRight } from "lucide-react";
+import { Shield, TrendingUp, Zap, Target, Eye, Users, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Eyebrow } from "@/components/ui/eyebrow";
 
@@ -81,6 +81,16 @@ const AIStrategyInsights = () => {
       icon: Zap,
       title: "Trust is earned with evidence, not configured",
       take: "Evals, logs, visible reasoning and undo are product features, not compliance add-ons. Autonomy isn't a toggle you flip; it's earned stage by stage, shadow, assist, limited release, scaled, each gated by evidence. And it's demoted without drama the moment the counter-metrics slip. Stepping back a level is a designed state, not a failure.",
+    },
+    {
+      icon: Eye,
+      title: "Automation changes human work, it doesn't remove it",
+      take: "When agents take the routine, people are left with the exceptions, the judgment calls, and the tiring job of watching the machine. That is harder work, not less of it, and it is where most rollouts quietly fail. Design the oversight, the escalation, and the moment a person has to step in as carefully as you design the agent itself.",
+    },
+    {
+      icon: Users,
+      title: "Adoption is a design problem, not a training problem",
+      take: "People delegate task by task, and how much they hand over tracks how much they trust the system and how much they stand to lose. You earn that with an interface that is mission control, not a form: one person managing a fleet of agents and stepping in only on the cases that need a human, never rubber-stamping every one. Build for managing, not approving.",
     },
     {
       icon: Shield,

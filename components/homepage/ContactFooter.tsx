@@ -132,30 +132,18 @@ export const Footer = () => {
   
   return (
     <footer className="bg-background border-t border-border">
-      <div className="max-w-6xl mx-auto px-6 py-16">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="text-center space-y-8"
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-10 sm:flex-row">
+        <p className="text-sm font-light text-muted-foreground">
+          © {currentYear} Binu Babu
+        </p>
+        <a
+          href="https://linkedin.com/in/binubdaniel"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm font-light text-muted-foreground transition-colors hover:text-foreground"
         >
-          {/* Main Footer Content */}
-          <div className="space-y-4">
-            <h3 className="text-2xl font-light text-foreground">Binu Babu</h3>
-            <div className="mx-auto h-px w-16 bg-foreground" />
-            <p className="font-light text-muted-foreground">
-              I design Autonomous Operational Systems
-            </p>
-          </div>
-
-          {/* Copyright */}
-          <div className="border-t border-border pt-8">
-            <p className="text-sm font-light text-muted-foreground">
-              © {currentYear} Binu Babu.
-            </p>
-          </div>
-        </motion.div>
+          LinkedIn
+        </a>
       </div>
     </footer>
   );
