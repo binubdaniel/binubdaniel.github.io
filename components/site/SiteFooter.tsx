@@ -32,6 +32,12 @@ export function SiteFooter() {
             >
               Playbook
             </Link>
+            <Link
+              href="/builder-loop"
+              className="transition-colors hover:text-foreground"
+            >
+              Builder Loop
+            </Link>
             <a
               href="https://linkedin.com/in/binubdaniel"
               target="_blank"

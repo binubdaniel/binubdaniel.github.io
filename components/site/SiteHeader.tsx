@@ -29,6 +29,12 @@ export function SiteHeader() {
           >
             Playbook
           </Link>
+          <Link
+            href="/builder-loop"
+            className="hidden transition-colors hover:text-foreground sm:inline"
+          >
+            Builder Loop
+          </Link>
           <ThemeSwitcher />
         </nav>
       </div>

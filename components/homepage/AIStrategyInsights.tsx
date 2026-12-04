@@ -135,9 +135,12 @@ const AIStrategyInsights = () => {
             ))}
           </motion.div>
 
-          {/* Playbook CTA */}
-          <motion.div variants={itemVariants} className="mt-16">
-            <div className="max-w-2xl border border-border p-8">
+          {/* Resources: the playbook and Builder Loop */}
+          <motion.div
+            variants={itemVariants}
+            className="mt-16 grid gap-8 md:grid-cols-2"
+          >
+            <div className="flex flex-col border border-border p-8">
               <h3 className="mb-4 text-xl font-light text-foreground">
                 The whole playbook
               </h3>
@@ -149,9 +152,27 @@ const AIStrategyInsights = () => {
               </p>
               <a
                 href="/product-playbook"
-                className="inline-flex items-center gap-3 bg-foreground px-8 py-4 font-light text-background transition-all duration-300 hover:bg-foreground/80"
+                className="mt-auto inline-flex items-center gap-3 self-start bg-foreground px-8 py-4 font-light text-background transition-all duration-300 hover:bg-foreground/80"
               >
                 <span>Read the playbook</span>
+                <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+            <div className="flex flex-col border border-border p-8">
+              <h3 className="mb-4 text-xl font-light text-foreground">
+                Builder Loop
+              </h3>
+              <p className="mb-6 font-light leading-relaxed text-muted-foreground">
+                A Claude Code plugin that reads your own sessions, scores how you
+                build with Claude across eight attributes, then coaches the gaps
+                with prompt rewrites, CLAUDE.md rules and a two-week plan. It runs
+                on your machine, and it is free.
+              </p>
+              <a
+                href="/builder-loop"
+                className="mt-auto inline-flex items-center gap-3 self-start bg-foreground px-8 py-4 font-light text-background transition-all duration-300 hover:bg-foreground/80"
+              >
+                <span>Get Builder Loop</span>
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>
