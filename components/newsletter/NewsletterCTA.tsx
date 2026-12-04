@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { markSubscribed } from "@/lib/newsletter-client";
 
 type Status = "idle" | "loading" | "done" | "error";
 
@@ -37,6 +38,7 @@ export function NewsletterCTA({
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Something went wrong.");
+      markSubscribed();
       setStatus("done");
       setMessage(data.message ?? "You are subscribed. Thanks.");
     } catch (err) {

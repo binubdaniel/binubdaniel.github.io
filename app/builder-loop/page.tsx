@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { CompactSubscribe } from "@/components/newsletter/CompactSubscribe";
 
 const ZIP = "/builder-loop/builder-loop-plugin.zip";
 
@@ -221,6 +222,23 @@ export default function BuilderLoop() {
                 <span>Download the plugin</span>
               </a>
             </div>
+          </div>
+        </div>
+
+        {/* Optional essays nudge (never gates the download) */}
+        <div className="mb-12 border border-border p-8">
+          <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+            Optional
+          </p>
+          <h2 className="mt-3 text-xl font-light text-foreground">
+            Prefer essays to plugins?
+          </h2>
+          <p className="mt-2 max-w-xl text-sm font-light leading-relaxed text-muted-foreground">
+            I write occasionally about building AI products you can hand real
+            work to. No spam, and the download above never needs your email.
+          </p>
+          <div className="mt-6 max-w-md">
+            <CompactSubscribe buttonLabel="Send me essays" />
           </div>
         </div>
 

@@ -11,6 +11,7 @@ import { SITE_URL } from "@/lib/site";
 import PostBody from "@/components/blog/PostBody";
 import { FadeIn } from "@/components/ui/fade-in";
 import { NewsletterCTA } from "@/components/newsletter/NewsletterCTA";
+import { EssaySubscribeBar } from "@/components/newsletter/EssaySubscribeBar";
 import { ShareButtons } from "@/components/blog/ShareButtons";
 import { getRelatedPosts } from "@/lib/posts";
 import { ArrowLeft } from "lucide-react";
@@ -239,6 +240,7 @@ export default async function BlogPostPage({
         <NewsletterCTA />
       </article>
       </FadeIn>
+      <EssaySubscribeBar />
     </main>
   );
 }
