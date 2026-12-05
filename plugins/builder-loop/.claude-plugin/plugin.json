@@ -1,0 +1,7 @@
+{
+  "name": "builder-loop",
+  "version": "1.4.0",
+  "description": "Builder Loop: private self-reflection and coaching for building products with Claude. /builder-reflect scores you on 8 AI-native builder attributes from your local Claude Code sessions; /builder-advisor turns that into before/after prompt rewrites, CLAUDE.md rules, skill drafts and a 2-week plan, and tracks progress. Runs locally; only an anonymised share card is meant to be shared.",
+  "author": { "name": "Binu Babu" },
+  "keywords": ["self-reflection", "coaching", "prompting", "productivity", "team"]
+}

@@ -86,7 +86,8 @@ export default function BuilderLoop() {
               <h3 className="mt-2 font-light text-foreground">Get your score</h3>
               <p className="mt-2 text-sm font-light leading-relaxed text-muted-foreground">
                 A score on eight attributes, a radar of your shape, and the real
-                sessions behind each one. Honest, not flattering.
+                sessions behind each one, in a tabbed report that opens in any
+                browser. Honest, not flattering.
               </p>
             </div>
             <div className="border border-border p-6">
@@ -97,7 +98,8 @@ export default function BuilderLoop() {
               <h3 className="mt-2 font-light text-foreground">Fix the gaps</h3>
               <p className="mt-2 text-sm font-light leading-relaxed text-muted-foreground">
                 Before and after rewrites of your own prompts, CLAUDE.md rules,
-                skill drafts, and a two-week plan you can actually follow.
+                skill drafts, and a two-week plan you can actually follow, in the
+                same tabbed page you open in your browser.
               </p>
             </div>
             <div className="border border-border p-6">
@@ -127,8 +129,10 @@ export default function BuilderLoop() {
                 writes everything to a folder in your home directory. Nothing is
                 uploaded. The private report quotes your own prompts and stays on
                 your disk. The only thing meant to leave is an anonymised share
-                card, scores and habits with no prompt text, so you can send it
-                to a lead or compare across a team without exposing your work.
+                card, scores and habits with no prompt text. It is an HTML page
+                that opens in any browser, with a markdown copy to paste, so you
+                can send it to a lead or compare across a team without exposing
+                your work.
               </p>
             </div>
           </div>
