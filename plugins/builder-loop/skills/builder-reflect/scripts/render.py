@@ -73,6 +73,10 @@ def main():
         cov.append(f"{excluded_n} automated session{'s' if excluded_n != 1 else ''} excluded")
     if machine_skipped:
         cov.append(f"{machine_skipped} machine turns not counted")
+    sw = S.get("subagent_work") or {}
+    sw_bits = [f"{sw.get(k, 0)} {k}" for k in ("tests", "commits", "edits") if sw.get(k)]
+    if sw_bits:
+        cov.append("subagents did " + ", ".join(sw_bits) + " (credited to you)")
     coverage = " · ".join(cov)
 
     # ---------- share.md (anonymised: no prompt text, no project names) ----------

@@ -72,14 +72,20 @@ In session mode, use `session-digest.json` / `session-scores.json` in place of
    (leverage), weight skills the user authored (project skills, and personal ones they wrote)
    above installed marketplace plugins: a long list of installed plugins is available capability,
    not evidence of systematising. `user_skills_installed` is the total across all of these.
-3. Steering signals matter most: `mid_turn_steers` (messages sent while Claude was working),
+3. Work delegated to subagents still counts as the builder's. Each session's
+   `subagent_contrib` (and `summary.subagent_work`) holds the tests, commits, PRs and edits
+   that ran inside subagents the builder spawned; `tests_run`, `commits`, `prs`, `edits` and
+   `shipped_signal` already fold these in. Do not mark someone down on A4 (verification) or A6
+   (shipping) just because the tests or commits ran in a subagent, not the main thread: delegating
+   and then verifying is leverage (A8), not a gap.
+4. Steering signals matter most: `mid_turn_steers` (messages sent while Claude was working),
    `interrupts`, and `corrections`. Read what those messages said. A steer that adds a
    constraint or catches a wrong direction early is good judgement (A5). Many "no, I meant"
    steers point to weak framing (A1).
-4. For 5–10 sessions that look most telling (longest, most corrections, ones that shipped
+5. For 5–10 sessions that look most telling (longest, most corrections, ones that shipped
    PRs, ones that were abandoned), open the raw transcript path listed in the digest and
    read the user turns, so your judgement rests on real behaviour, not only the counters.
-5. If `export=` was given, skim the claude.ai conversations for range and judgement signals.
+6. If `export=` was given, skim the claude.ai conversations for range and judgement signals.
 
 ## Step 3 — Score
 

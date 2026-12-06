@@ -16,6 +16,10 @@ Every artifact is a self-contained HTML page that opens in any browser, no edito
 or add it to your org's plugin catalog so everyone gets it. Commands are then
 `/builder-loop:builder-reflect` and `/builder-loop:builder-advisor` (the short names usually work too).
 
+**From source (for development):** this plugin's full source lives in this repo under
+`plugins/builder-loop/` (`.claude-plugin/`, `skills/`, `scripts/`). Edit it there, then run
+`./plugins/builder-loop/build.sh` to rebuild `builder-loop-plugin.zip` and re-upload it.
+
 ## Share with your lead
 Only the share card: `share.html` (opens in any browser), `share.md` (to paste into chat), or
 `share.json` (for team roll-ups). Scores and habits, no prompt text. Read it before sending.
