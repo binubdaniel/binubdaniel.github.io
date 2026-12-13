@@ -23,7 +23,7 @@ export const StructuredData: React.FC<StructuredDataProps> = ({ type, data }) =>
 // Predefined structured data for Binu Babu
 export const BinuBabuPersonSchema = {
   name: "Binu Babu",
-  jobTitle: "AI Product Leader",
+  jobTitle: "AI Product Lead",
   description: "Binu Babu designs Autonomous Operational Systems (AOS): AI that runs real operational work end to end, where agents do the work and people set goals, judge exceptions, and own the outcome. Autonomy matched to reversibility; trust earned with evidence.",
   url: "https://binubabu.in",
   sameAs: [
@@ -43,7 +43,7 @@ export const BinuBabuPersonSchema = {
   ],
   hasOccupation: {
     "@type": "Occupation",
-    "name": "AI Product Leader",
+    "name": "AI Product Lead",
     "description": "Designing Autonomous Operational Systems: agents that run real operational work, with autonomy matched to reversibility and trust earned with evidence"
   }
 };

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Multi-Agent Orchestration",
     "Agent Memory Systems",
     "AI Evals and Guardrails",
-    "AI Product Leader",
+    "AI Product Lead",
     "AI Product Strategy",
     "Enterprise AI Platforms",
     "Production-Ready AI Systems",

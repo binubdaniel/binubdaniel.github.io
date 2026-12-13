@@ -66,20 +66,19 @@ const HeroSection = () => {
                 </h1>
                 <div className="h-px w-32 bg-foreground" />
                 <p className="text-xl md:text-2xl text-muted-foreground font-light">
-                  AI Product Leader @Techjays · AI you can hand real work to
+                  Product @ Techjays · AI you can hand real work to
                 </p>
                 <p className="text-lg text-foreground max-w-2xl leading-relaxed font-light">
-                  Everyone has the same models now. Almost no one has AI
-                  they&apos;d trust with real operational work. Closing that gap
-                  is what I do. I design{" "}
+                  Everyone has the same models. Almost no one has AI
+                  they&apos;d trust with real operational work. I close that gap
+                  with{" "}
                   <span className="text-foreground font-normal">
                     Autonomous Operational Systems (AOS)
                   </span>
-                  : agents that run the work end to end, while people set the
-                  goals, judge the exceptions, and own the outcome. The moat was
-                  never the model. It&apos;s knowing what to hand over, matching
-                  autonomy to how reversible a decision is, and earning trust one
-                  piece of evidence at a time.
+                  : agents run the work end to end, while people set goals,
+                  judge exceptions, and own the outcome. The moat was never the
+                  model. It&apos;s knowing what to hand over, matching autonomy
+                  to reversibility, and earning trust with evidence.
                 </p>
               </motion.div>
             </motion.div>

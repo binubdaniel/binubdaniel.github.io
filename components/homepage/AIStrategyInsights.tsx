@@ -4,6 +4,7 @@ import React from "react";
 import { Shield, TrendingUp, Zap, Target, Eye, Users, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Eyebrow } from "@/components/ui/eyebrow";
+import AOSLifecycleDiagram from "@/components/AOSLifecycleDiagram";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -70,7 +71,7 @@ const AIStrategyInsights = () => {
     {
       icon: Target,
       title: "Autonomy follows reversibility",
-      take: "Match how much an agent can do to how reversible the decision is. Behind two-way doors, agents move fast and report. At one-way doors, closing an account, filing with a network, a person stays in the loop. The delegation test is simple: hand over the work only where the expected loss is lower than the value released. The right autonomy level is a design decision per decision, not a model setting.",
+      take: "Match how much an agent can do to how reversible the decision is. Behind two-way doors, agents move fast and report. At one-way doors like closing an account or filing with a network, a person stays in the loop. The delegation test is simple: hand over the work only where the expected loss is lower than the value released. The right autonomy level is a design decision per decision, not a model setting.",
     },
     {
       icon: TrendingUp,
@@ -80,12 +81,12 @@ const AIStrategyInsights = () => {
     {
       icon: Zap,
       title: "Trust is earned with evidence, not configured",
-      take: "Evals, logs, visible reasoning and undo are product features, not compliance add-ons. Autonomy isn't a toggle you flip; it's earned stage by stage, shadow, assist, limited release, scaled, each gated by evidence. And it's demoted without drama the moment the counter-metrics slip. Stepping back a level is a designed state, not a failure.",
+      take: "Evals, logs, visible reasoning and undo are product features, not compliance add-ons. Autonomy isn't a toggle you flip; it's earned stage by stage (shadow, assist, limited release, scaled), each gated by evidence. And it's demoted without drama the moment the counter-metrics slip. Stepping back a level is a designed state, not a failure.",
     },
     {
       icon: Eye,
       title: "Automation changes human work, it doesn't remove it",
-      take: "When agents take the routine, people are left with the exceptions, the judgment calls, and the tiring job of watching the machine. That is harder work, not less of it, and it is where most rollouts quietly fail. Design the oversight, the escalation, and the moment a person has to step in as carefully as you design the agent itself.",
+      take: "When agents take the routine, people are left with the exceptions, the judgment calls, and the tiring job of watching the machine. That is harder work, not less of it, and it is where most rollouts quietly fail. Design the oversight, the escalation, and the handoff back to a person as carefully as you design the agent itself.",
     },
     {
       icon: Users,
@@ -95,7 +96,7 @@ const AIStrategyInsights = () => {
     {
       icon: Shield,
       title: "Design for failure, or the agent designs it for you",
-      take: "Your agent will be wrong. Treat every one like a new employee with a badge, a role and a budget: its own identity, permissions scoped to the job, hard spend caps, and a logged, reversible trail. Then storyboard the failure paths, escalation, degraded mode, kill switch, recovery, before launch. Guardrails are structural, not instructions bolted on afterwards.",
+      take: "Your agent will be wrong. Treat every one like a new employee with a badge, a role and a budget: its own identity, permissions scoped to the job, hard spend caps, and a logged, reversible trail. Then, before launch, storyboard the failure paths: escalation, degraded mode, kill switch, recovery. Guardrails are structural, not instructions bolted on afterwards.",
     },
   ];
 
@@ -133,6 +134,14 @@ const AIStrategyInsights = () => {
             {opinions.map((insight) => (
               <InsightCard key={insight.title} {...insight} />
             ))}
+          </motion.div>
+
+          {/* Lifecycle diagram: the framework at a glance */}
+          <motion.div
+            variants={itemVariants}
+            className="mt-16 border border-border p-8 md:p-12"
+          >
+            <AOSLifecycleDiagram />
           </motion.div>
 
           {/* Resources: the playbook and Builder Loop */}

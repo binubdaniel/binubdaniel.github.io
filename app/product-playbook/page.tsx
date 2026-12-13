@@ -6,6 +6,7 @@ import { ChevronDown, ChevronRight, CheckCircle2, AlertCircle, ArrowRight } from
 import { StructuredData, PlaybookArticleSchema } from '@/components/StructuredData';
 import { Eyebrow } from '@/components/ui/eyebrow';
 import { NewsletterCTA } from '@/components/newsletter/NewsletterCTA';
+import AOSLifecycleDiagram from '@/components/AOSLifecycleDiagram';
 
 const ProductPlaybook = () => {
   const [expandedPhase, setExpandedPhase] = useState<string | null>(null);
@@ -538,6 +539,11 @@ const ProductPlaybook = () => {
             purpose, so cherry-pick what fits your situation rather than
             following it like a recipe.
           </p>
+        </div>
+
+        {/* The lifecycle at a glance: Goals -> Systems + Capabilities -> Routines -> Outcomes. */}
+        <div className="mb-12 border border-border p-8 md:p-12">
+          <AOSLifecycleDiagram />
         </div>
 
         {/* The AOS method: the discovery -> design -> rollout spine. */}
