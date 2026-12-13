@@ -71,32 +71,32 @@ const AIStrategyInsights = () => {
     {
       icon: Target,
       title: "Autonomy follows reversibility",
-      take: "Match how much an agent can do to how reversible the decision is. Behind two-way doors, agents move fast and report. At one-way doors like closing an account or filing with a network, a person stays in the loop. The delegation test is simple: hand over the work only where the expected loss is lower than the value released. The right autonomy level is a design decision per decision, not a model setting.",
+      take: "Match what an agent can do to how reversible the decision is. Behind two-way doors, agents move fast and report. At one-way doors like closing an account, a person stays in the loop. Hand over work only where the expected loss is lower than the value released. Autonomy is a decision per decision, not a model setting.",
     },
     {
       icon: TrendingUp,
       title: "Deciding is the premium; building is the commodity",
-      take: "When every team can call the same models and ship in a weekend, building stops being the moat. What compounds is judgment built into data, workflows and trust: knowing which operation to hand over, where work actually waits, and what a customer would never forgive. Everyone gets the same models. Not everyone gets the same judgment.",
+      take: "When every team can call the same models and ship in a weekend, building stops being the moat. What compounds is judgment: which operation to hand over, where work actually waits, what a customer would never forgive. Everyone gets the same models. Not everyone gets the same judgment.",
     },
     {
       icon: Zap,
       title: "Trust is earned with evidence, not configured",
-      take: "Evals, logs, visible reasoning and undo are product features, not compliance add-ons. Autonomy isn't a toggle you flip; it's earned stage by stage (shadow, assist, limited release, scaled), each gated by evidence. And it's demoted without drama the moment the counter-metrics slip. Stepping back a level is a designed state, not a failure.",
+      take: "Evals, logs, visible reasoning and undo are product features, not compliance add-ons. Autonomy isn't a toggle; it's earned stage by stage (shadow, assist, limited release, scaled), each gated by evidence, and demoted without drama when the counter-metrics slip. Stepping back a level is a designed state, not a failure.",
     },
     {
       icon: Eye,
       title: "Automation changes human work, it doesn't remove it",
-      take: "When agents take the routine, people are left with the exceptions, the judgment calls, and the tiring job of watching the machine. That is harder work, not less of it, and it is where most rollouts quietly fail. Design the oversight, the escalation, and the handoff back to a person as carefully as you design the agent itself.",
+      take: "When agents take the routine, people are left with the exceptions, the judgment calls, and the tiring job of watching the machine. That is harder work, not less of it, and where most rollouts quietly fail. Design the oversight and the handoff back to a person as carefully as the agent itself.",
     },
     {
       icon: Users,
       title: "Adoption is a design problem, not a training problem",
-      take: "People delegate task by task, and how much they hand over tracks how much they trust the system and how much they stand to lose. You earn that with an interface that is mission control, not a form: one person managing a fleet of agents and stepping in only on the cases that need a human, never rubber-stamping every one. Build for managing, not approving.",
+      take: "People delegate task by task, and how much they hand over tracks how much they trust the system and stand to lose. Earn it with an interface that is mission control, not a form: one person managing a fleet of agents, stepping in only where a human is needed. Build for managing, not approving.",
     },
     {
       icon: Shield,
       title: "Design for failure, or the agent designs it for you",
-      take: "Your agent will be wrong. Treat every one like a new employee with a badge, a role and a budget: its own identity, permissions scoped to the job, hard spend caps, and a logged, reversible trail. Then, before launch, storyboard the failure paths: escalation, degraded mode, kill switch, recovery. Guardrails are structural, not instructions bolted on afterwards.",
+      take: "Your agent will be wrong. Treat every one like a new employee with a badge: its own identity, permissions scoped to the job, hard spend caps, a logged and reversible trail. Before launch, storyboard the failure paths: escalation, degraded mode, kill switch, recovery. Guardrails are structural, not bolted on afterwards.",
     },
   ];
 
