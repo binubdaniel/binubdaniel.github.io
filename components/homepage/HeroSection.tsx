@@ -70,15 +70,15 @@ const HeroSection = () => {
                 </p>
                 <p className="text-lg text-foreground max-w-2xl leading-relaxed font-light">
                   Everyone has the same models. Almost no one has AI
-                  they&apos;d trust with real operational work. I close that gap
+                  they&apos;d trust with real operational work. We close that gap
                   with{" "}
                   <span className="text-foreground font-normal">
                     Autonomous Operational Systems (AOS)
                   </span>
                   : agents run the work end to end, while people set goals,
                   judge exceptions, and own the outcome. The moat was never the
-                  model. It&apos;s knowing what to hand over, matching autonomy
-                  to reversibility, and earning trust with evidence.
+                  model. It&apos;s knowing what to hand over, and earning trust
+                  with evidence.
                 </p>
               </motion.div>
             </motion.div>
